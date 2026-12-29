@@ -1,0 +1,3 @@
+# Windows line endings break shell scripts on handhelds.
+* text=auto eol=lf
+*.png binary

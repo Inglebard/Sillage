@@ -1,0 +1,322 @@
+# Sillage language file
+#
+# To add a language, copy this file as lang-xx.txt (lang-es.txt, lang-de.txt...) next to the
+# others, translate what follows each = sign and restart the game. The language then shows up in
+# Settings > Language.
+#
+#  - Do not change the keys on the left of =
+#  - Keep {0} {1} {2}: the game fills them in
+#  - \n starts a new line
+#  - Save as UTF-8. Upper or lower case, the game shows capitals only. Latin alphabet only.
+#  - A missing line falls back to English
+
+LANGUAGE = English
+
+# --- Buttons
+BTN.UP = Up
+BTN.DOWN = Down
+BTN.LEFT = Left
+BTN.RIGHT = Right
+KEY.SPACE = Space
+KEY.SHIFT = Shift
+KEY.ESC = Esc
+
+# --- Button setup
+CAL.TITLE = Button setup
+CAL.PRESS = Press
+CAL.PUSH = Push
+CAL.DPAD = Directional pad
+CAL.LX = Left stick to the right
+CAL.LY = Left stick up
+CAL.RX = Right stick to the right
+CAL.RY = Right stick up
+CAL.STICK = Push the stick
+CAL.USED = Already used
+CAL.WAIT = No such button? Wait {0} s
+CAL.LABEL = Go by the label printed on the button
+
+# --- Title menu
+TITLE.TAG = Five echoes. One galaxy. No planned return.
+TITLE.HINT = D-pad and {0}
+TITLE.VERSION = Version {0}
+MENU.CONTINUE = Continue
+MENU.NEW = New game
+MENU.ERASE = Erase saved game?
+MENU.STYLE = Style: {0}
+MENU.SETTINGS = Settings
+MENU.QUIT = Quit
+BOOT.1 = Relay 34 / Navigation core
+BOOT.2 = Memory ......... 2048 blocks OK
+BOOT.3 = Gyroscopes ..... OK
+BOOT.4 = Hibernation .... lifted
+BOOT.5 = Crew ........... 1
+BOOT.6 = Incoming signal  unknown origin
+
+# --- Settings
+OPT.LANG = Language
+OPT.STYLE = Graphics style
+OPT.PHOSPHOR = Phosphor
+OPT.GLOW = Neon glow
+OPT.CRT = CRT effect
+OPT.SOUND = Sound
+OPT.INVERT = Invert vertical axis
+OPT.PERF = Performance counter
+OPT.BUTTONS = Set up buttons again
+VAL.YES = Yes
+VAL.NO = No
+VAL.NEON = Neon
+VAL.VOXEL = Voxel
+VAL.GREEN = Green
+VAL.AMBER = Amber
+VAL.CYAN = Cyan
+UNIT.FPS = FPS
+UNIT.LY = LY
+
+# --- Pause menu, log, codex
+PAUSE.TITLE = Ship terminal
+PAUSE.RESUME = Resume
+PAUSE.LOG = Log
+PAUSE.CODEX = Codex ({0})
+PAUSE.TOTITLE = Back to title
+PAUSE.ECHO = Echo {0}/5: {1}
+PAUSE.ALLECHOES = All five echoes recovered
+LOG.ECHOES = Echoes recovered
+LOG.NEXT = Next echo
+LOG.CREDITS = Credits
+LOG.SPECIES = Species scanned
+LOG.PIRATES = Pirates downed
+LOG.JUMPS = Jumps
+LOG.CONTRACTS = Contracts
+LOG.NONE = No active contract
+LOG.TOSTATION = > Station
+CODEX.TITLE = Codex
+CODEX.EMPTY = No species scanned yet. Land somewhere.
+CODEX.ORIGIN = Origin: {0}
+CODEX.REWARD = Reward: {0} CR
+
+# --- Actions (bottom bar and prompts)
+ACT.NEXT = Next
+ACT.BUY = Buy
+ACT.SELL = Sell
+ACT.TAB = Tab
+ACT.LAUNCH = Launch
+ACT.INSTALL = Install
+ACT.ACCEPT = Accept
+ACT.TARGET = Target
+ACT.GALAXY = Galaxy
+ACT.SYSTEM = System
+ACT.ECHO = Echo
+ACT.JUMP = Jump
+ACT.CLOSE = Close
+ACT.BACK = Back
+ACT.CHANGE = Change
+ACT.RESCUE = Launch the escape pod
+ACT.DOCK = Dock
+ACT.LAND = Land
+ACT.BOARD = Board ship
+ACT.SCAN = Scan
+ACT.LISTEN = Listen to the echo
+ACT.SEARCH = Search: {0}
+
+# --- Dashboard (5 letters at most for BAR)
+BAR.SHIELD = Shld
+BAR.HULL = Hull
+BAR.THROTTLE = Thrtl
+BAR.HEAT = Heat
+BAR.BOOST = Boost
+BAR.O2 = O2
+BAR.SUIT = Suit
+BAR.JET = Jet
+HUD.HOLD = Hold
+HUD.FUEL = Fuel
+HUD.TARGET = Target
+HUD.HULL = Hull {0}%
+HUD.BOUNTY = Bounty {0}
+HUD.DANGER = Danger {0}
+HUD.CRUISE = Cruise
+HUD.BOOST = Boost
+HUD.JUMP = Jump: {0}
+HUD.ALT = Altitude
+HUD.ORBIT = Orbit at 430
+HUD.SHIP = Ship
+HUD.ECHO = Echo
+HUD.UNKNOWN = Unknown species
+HUD.BEHAVIOR = Behavior?
+HUD.HARVEST = Harvestable
+# Four letters: north, east, south, west
+HUD.COMPASS = NESW
+FX.TRANSIT = In transit
+FX.EXIT = Leaving atmosphere
+FX.ENTRY = Atmospheric entry
+FX.DOCK = Automatic docking
+DEAD.TITLE = Signal lost
+DEAD.HULL = Hull breached
+DEAD.SUIT = Suit failure
+
+# --- Names
+NAME.STATION = {0} Station
+NAME.BELT = {0} Cluster
+NAME.PIRATE = Pirate {0}
+NAME.POLICE = Patrol {0}
+NAME.TRADER = Trader {0}
+KIND.STAR = Star
+KIND.PLANET = Planet
+KIND.STATION = Station
+KIND.BELT = Asteroid field
+KIND.SHIP = Ship
+KIND.FLORA = Flora
+KIND.MINERAL = Mineral
+KIND.FAUNA = Fauna
+STAR.M = Red dwarf
+STAR.K = Orange
+STAR.G = Yellow
+STAR.F = White
+STAR.B = Blue
+STAR.N = Neutron star
+ECO.FARM = Farming
+ECO.MINE = Mining
+ECO.INDUSTRY = Industrial
+ECO.SCIENCE = Scientific
+ECO.NONE = None
+PLANET.OCEAN = Ocean
+PLANET.LUSH = Lush
+PLANET.DESERT = Desert
+PLANET.ICE = Frozen
+PLANET.VOLCANO = Volcanic
+PLANET.ROCK = Rocky
+PLANET.TOXIC = Toxic
+PLANET.GAS = Gas giant
+WEATHER.RAIN = Rain
+WEATHER.POLLEN = Pollen
+WEATHER.SAND = Sand
+WEATHER.SNOW = Snow
+WEATHER.ASH = Ash
+WEATHER.SPORES = Spores
+WEATHER.CALM = Calm
+MOOD.SHY = Shy
+MOOD.CALM = Placid
+MOOD.CURIOUS = Curious
+MOOD.HOSTILE = Aggressive
+POI.ECHO = Echo
+POI.WRECK = Wreck
+POI.MONOLITH = Monolith
+POI.BEACON = Beacon
+
+# --- Station
+TAB.MARKET = Market
+TAB.WORKSHOP = Workshop
+TAB.CONTRACTS = Contracts
+MARKET.GOODS = Goods
+MARKET.PRICE = Price
+MARKET.TREND = Trend
+MARKET.OWNED = Owned
+MARKET.LOW = Blue: good to buy
+MARKET.HIGH = Yellow: good to sell
+GOOD.WATER = Water
+GOOD.FOOD = Food
+GOOD.BIOMASS = Biomass
+GOOD.ORE = Ore
+GOOD.METAL = Metals
+GOOD.CRYSTAL = Crystals
+GOOD.MEDICINE = Medicine
+GOOD.PARTS = Components
+GOOD.LUXURY = Luxuries
+GOOD.ARTIFACT = Artifacts
+UPG.LASER = Laser cannon
+UPG.SHIELD = Shield
+UPG.HOLD = Cargo hold
+UPG.JUMP = Jump drive
+UPG.SUIT = Suit
+SUIT.1 = Standard
+SUIT.2 = Reinforced
+SUIT.3 = Thermal
+SUIT.4 = Abyssal
+SHOP.REPAIR = Repair hull
+SHOP.REFUEL = Refuel
+SHOP.MAX = Max
+JOB.OFFERS = Available
+JOB.NOOFFERS = Nothing right now
+JOB.ACTIVE = Active
+JOB.NOACTIVE = None
+JOB.REWARD = Reward {0} CR
+JOB.DELIVER = Deliver {0} T to {1}
+JOB.HUNT1 = Shoot down 1 pirate
+JOB.HUNT = Shoot down {0} pirates
+JOB.SCAN = Scan {0} new species
+
+# --- Star map
+MAP.TITLE = Star map
+MAP.SYSTEM = {0} system
+MAP.RANGE = Range {0} LY
+MAP.DELIVERY = Delivery
+MAP.STAR = Star
+MAP.PLANETS = Planets
+MAP.ECONOMY = Economy
+MAP.DANGER = Danger
+MAP.DISTANCE = Distance
+MAP.FUEL = Fuel
+MAP.HERE = Current position
+MAP.NOTSPACE = Only from space
+MAP.TOOFAR = Out of range
+MAP.NOFUEL = Not enough fuel
+
+# --- Messages
+MSG.HOLDFULL = Cargo hold full
+MSG.SHIELDDOWN = Shield down
+MSG.RESCUED = Pod recovered. Half the cargo is lost.
+MSG.CRUISEOFF = Cruise off
+MSG.CRUISEON = Cruise engaged
+MSG.CRUISENO = Cruise blocked: hostiles nearby
+MSG.ALLY = You hit an ally. The patrol returns fire.
+MSG.BOUNTY = Bounty: +{0} CR
+MSG.ARRIVED = Arrived: {0}
+MSG.SCOOP = Collecting fuel
+MSG.TOOFAST = Too fast
+MSG.OVERHEAT = Cannon overheated
+MSG.AMBUSH1 = Ambush! 1 hostile
+MSG.AMBUSH = Ambush! {0} hostiles
+MSG.SYSTEM = {0} system, {1}
+MSG.TARGET = Target: {0}
+MSG.CHARGING = Charging jump to {0}
+MSG.JOBDONE = Contract complete: +{0} CR
+MSG.NOCREDITS = Not enough credits
+MSG.BYE = Safe flight, Engoulevent
+MSG.NOTSOLD = Not sold here
+MSG.JOBMAX = 4 contracts at most
+MSG.NOROOM = Not enough room in the hold
+MSG.PLANET = {0}: {1}
+MSG.ECHONEAR = Echo nearby. Follow the marker.
+MSG.LANDHINT = Fly low to land [{0}]
+MSG.ORBIT = Orbiting {0}
+MSG.ATTACK = {0} attacks. Push it back [{1}]
+MSG.AIRBAD = Air: hostile. Watch your O2.
+MSG.AIROK = Air: tolerable. Watch your O2.
+MSG.IMPACT = Ground impact
+MSG.LIQUID = Liquid surface: cannot land
+MSG.TOOHIGH = Descend below 45 m
+MSG.NEWSPECIES = New: {0} +{1} CR
+MSG.FALL = Hard fall
+MSG.O2LOW = Low O2. Return to the ship.
+MSG.RESUMED = Resumed: {0}
+
+# --- Story
+# {0} planet, {1} align button, {2} cruise button
+STORY.INTRO.T = Sillage / Back in service
+STORY.INTRO = Scout ship "Engoulevent". Hibernation: 112 years.\nA signal keeps repeating from {0}: an echo, the first of five.\nTarget locked. Align the nose [{1}], engage cruise [{2}], land, listen.
+# {0} scan button, {1} beam button, {2} jetpack button
+STORY.FOOT.T = On foot
+STORY.FOOT = Walk up to life forms and scan them [{0}]: each new species earns credits.\nThe beam [{1}] harvests plants and minerals. [{2}]: jetpack.\nGet back on board to refill your O2.
+STORY.ECHO.T = Echo {0} / 5
+STORY.ECHO1 = "...this is cartographer Idra Voss. I am leaving five beacons behind me. If anyone hears them, then silence has not won."
+STORY.ECHO2 = "Not all the stars here are in their place. Something has tidied them. At first I blamed my instruments."
+STORY.ECHO3 = "My crew has gone home. I do not hold it against them. At night, the stones sing on the same frequency as my radar."
+STORY.ECHO4 = "They are not ruins. They are punctuation. The whole galaxy is a sentence, and I have only read the commas."
+STORY.ECHO5 = "I have reached the full stop. It is empty. It is waiting for a name. I did not dare. You write it, pilot."
+STORY.NEXT = Next echo: {0}, {1} LY away. +500 CR.
+STORY.END = Voss's wake ends here. Yours begins. +10 000 CR.
+STORY.MONOLITH = The stone hums. Your tanks fill up on their own: +35 fuel.\nNobody understands why. Do not ask too loudly.
+STORY.LORE1 = Corrupted log. Last entry: "Pressure stable. The beasts watch us sleep."
+STORY.LORE2 = The module has been empty for a century. The coffee maker is still powered on.
+STORY.LORE3 = Cargo manifest: 40 T of seeds. No trace of them. The valley is very green.
+STORY.LORE4 = A message scratched into the hull: "Do not repair. We are happy here."
+STORY.LORE5 = Survey buoy. Its readings are still worth something.

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Sillage.sh</path>
+    <name>Sillage</name>
+    <desc>An original space exploration game. Fly, trade, fight, land on procedural planets, scan their wildlife and follow five echoes across a generated galaxy, in neon wireframe or in voxels.</desc>
+    <releasedate>20261229T000000</releasedate>
+    <developer>Sillage authors</developer>
+    <publisher>Sillage authors</publisher>
+    <genre>Adventure</genre>
+    <image>./sillage/screenshot.png</image>
+  </game>
+</gameList>

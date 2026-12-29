@@ -1,0 +1,4 @@
+# Incomplete language used by the tests: extended letters and fallback to English.
+LANGUAGE = Zażółć Test
+MENU.NEW = Nueva partida ¡ñ! Größe ŘŠŽĚ őű şğİ
+MENU.SETTINGS = Einstellungen für Übergröße

@@ -1,0 +1,322 @@
+# Sillage language file
+#
+# To add a language, copy this file as lang-xx.txt (lang-es.txt, lang-de.txt...) next to the
+# others, translate what follows each = sign and restart the game. The language then shows up in
+# Settings > Language.
+#
+#  - Do not change the keys on the left of =
+#  - Keep {0} {1} {2}: the game fills them in
+#  - \n starts a new line
+#  - Save as UTF-8. Upper or lower case, the game shows capitals only. Latin alphabet only.
+#  - A missing line falls back to English
+
+LANGUAGE = Français
+
+# --- Buttons
+BTN.UP = Haut
+BTN.DOWN = Bas
+BTN.LEFT = Gauche
+BTN.RIGHT = Droite
+KEY.SPACE = Espace
+KEY.SHIFT = Maj
+KEY.ESC = Échap
+
+# --- Button setup
+CAL.TITLE = Configuration des commandes
+CAL.PRESS = Appuyez sur
+CAL.PUSH = Poussez
+CAL.DPAD = Croix directionnelle
+CAL.LX = Stick gauche vers la droite
+CAL.LY = Stick gauche vers le haut
+CAL.RX = Stick droit vers la droite
+CAL.RY = Stick droit vers le haut
+CAL.STICK = Poussez le stick
+CAL.USED = Déjà utilisé
+CAL.WAIT = Touche absente ? Attendez {0} s
+CAL.LABEL = L'étiquette imprimée sur le bouton fait foi
+
+# --- Title menu
+TITLE.TAG = Cinq échos. Une galaxie. Aucun retour prévu.
+TITLE.HINT = Croix et {0}
+TITLE.VERSION = Version {0}
+MENU.CONTINUE = Continuer
+MENU.NEW = Nouvelle partie
+MENU.ERASE = Effacer la sauvegarde ?
+MENU.STYLE = Style : {0}
+MENU.SETTINGS = Réglages
+MENU.QUIT = Quitter
+BOOT.1 = Relais 34 / Noyau de navigation
+BOOT.2 = Mémoire ........ 2048 blocs OK
+BOOT.3 = Gyroscopes ..... OK
+BOOT.4 = Hibernation .... levée
+BOOT.5 = Équipage ....... 1
+BOOT.6 = Signal entrant . origine inconnue
+
+# --- Settings
+OPT.LANG = Langue
+OPT.STYLE = Style graphique
+OPT.PHOSPHOR = Phosphore
+OPT.GLOW = Halo néon
+OPT.CRT = Effet cathodique
+OPT.SOUND = Son
+OPT.INVERT = Axe vertical inversé
+OPT.PERF = Compteur de performances
+OPT.BUTTONS = Reconfigurer les boutons
+VAL.YES = Oui
+VAL.NO = Non
+VAL.NEON = Néon
+VAL.VOXEL = Voxel
+VAL.GREEN = Vert
+VAL.AMBER = Ambre
+VAL.CYAN = Cyan
+UNIT.FPS = IPS
+UNIT.LY = AL
+
+# --- Pause menu, log, codex
+PAUSE.TITLE = Terminal de bord
+PAUSE.RESUME = Reprendre
+PAUSE.LOG = Journal
+PAUSE.CODEX = Codex ({0})
+PAUSE.TOTITLE = Retour au titre
+PAUSE.ECHO = Écho {0}/5 : {1}
+PAUSE.ALLECHOES = Les cinq échos sont réunis
+LOG.ECHOES = Échos retrouvés
+LOG.NEXT = Écho suivant
+LOG.CREDITS = Crédits
+LOG.SPECIES = Espèces analysées
+LOG.PIRATES = Pirates abattus
+LOG.JUMPS = Sauts
+LOG.CONTRACTS = Contrats
+LOG.NONE = Aucun contrat en cours
+LOG.TOSTATION = > Station
+CODEX.TITLE = Codex
+CODEX.EMPTY = Aucune espèce analysée. Posez-vous quelque part.
+CODEX.ORIGIN = Origine : {0}
+CODEX.REWARD = Prime : {0} CR
+
+# --- Actions (bottom bar and prompts)
+ACT.NEXT = Suite
+ACT.BUY = Acheter
+ACT.SELL = Vendre
+ACT.TAB = Onglet
+ACT.LAUNCH = Décoller
+ACT.INSTALL = Installer
+ACT.ACCEPT = Accepter
+ACT.TARGET = Cibler
+ACT.GALAXY = Galaxie
+ACT.SYSTEM = Système
+ACT.ECHO = Écho
+ACT.JUMP = Sauter
+ACT.CLOSE = Fermer
+ACT.BACK = Retour
+ACT.CHANGE = Changer
+ACT.RESCUE = Lancer la capsule de secours
+ACT.DOCK = Accoster
+ACT.LAND = Se poser
+ACT.BOARD = Embarquer
+ACT.SCAN = Analyser
+ACT.LISTEN = Écouter l'écho
+ACT.SEARCH = Fouiller : {0}
+
+# --- Dashboard (5 letters at most for BAR)
+BAR.SHIELD = Boucl
+BAR.HULL = Coque
+BAR.THROTTLE = Gaz
+BAR.HEAT = Chal
+BAR.BOOST = Boost
+BAR.O2 = O2
+BAR.SUIT = Combi
+BAR.JET = Propu
+HUD.HOLD = Soute
+HUD.FUEL = Carb
+HUD.TARGET = Cible
+HUD.HULL = Coque {0}%
+HUD.BOUNTY = Prime {0}
+HUD.DANGER = Danger {0}
+HUD.CRUISE = Croisière
+HUD.BOOST = Boost
+HUD.JUMP = Saut : {0}
+HUD.ALT = Altitude
+HUD.ORBIT = Orbite à 430
+HUD.SHIP = Vaisseau
+HUD.ECHO = Écho
+HUD.UNKNOWN = Espèce inconnue
+HUD.BEHAVIOR = Comportement ?
+HUD.HARVEST = Récoltable
+# Four letters: north, east, south, west
+HUD.COMPASS = NESO
+FX.TRANSIT = Transit
+FX.EXIT = Sortie d'atmosphère
+FX.ENTRY = Entrée atmosphérique
+FX.DOCK = Accostage automatique
+DEAD.TITLE = Signal perdu
+DEAD.HULL = Coque rompue
+DEAD.SUIT = Combinaison défaillante
+
+# --- Names
+NAME.STATION = Station {0}
+NAME.BELT = Amas {0}
+NAME.PIRATE = Pirate {0}
+NAME.POLICE = Patrouille {0}
+NAME.TRADER = Cargo {0}
+KIND.STAR = Étoile
+KIND.PLANET = Planète
+KIND.STATION = Station
+KIND.BELT = Ceinture
+KIND.SHIP = Vaisseau
+KIND.FLORA = Flore
+KIND.MINERAL = Minéral
+KIND.FAUNA = Faune
+STAR.M = Naine rouge
+STAR.K = Orange
+STAR.G = Jaune
+STAR.F = Blanche
+STAR.B = Bleue
+STAR.N = Étoile à neutrons
+ECO.FARM = Agricole
+ECO.MINE = Minière
+ECO.INDUSTRY = Industrielle
+ECO.SCIENCE = Scientifique
+ECO.NONE = Aucune
+PLANET.OCEAN = Océanique
+PLANET.LUSH = Luxuriante
+PLANET.DESERT = Désertique
+PLANET.ICE = Glaciale
+PLANET.VOLCANO = Volcanique
+PLANET.ROCK = Rocheuse
+PLANET.TOXIC = Toxique
+PLANET.GAS = Gazeuse
+WEATHER.RAIN = Pluie
+WEATHER.POLLEN = Pollen
+WEATHER.SAND = Sable
+WEATHER.SNOW = Neige
+WEATHER.ASH = Cendre
+WEATHER.SPORES = Spores
+WEATHER.CALM = Calme
+MOOD.SHY = Craintif
+MOOD.CALM = Placide
+MOOD.CURIOUS = Curieux
+MOOD.HOSTILE = Agressif
+POI.ECHO = Écho
+POI.WRECK = Épave
+POI.MONOLITH = Monolithe
+POI.BEACON = Balise
+
+# --- Station
+TAB.MARKET = Marché
+TAB.WORKSHOP = Atelier
+TAB.CONTRACTS = Contrats
+MARKET.GOODS = Produit
+MARKET.PRICE = Prix
+MARKET.TREND = Cours
+MARKET.OWNED = À bord
+MARKET.LOW = Bleu : bon à acheter
+MARKET.HIGH = Jaune : bon à vendre
+GOOD.WATER = Eau
+GOOD.FOOD = Vivres
+GOOD.BIOMASS = Biomasse
+GOOD.ORE = Minerais
+GOOD.METAL = Métaux
+GOOD.CRYSTAL = Cristaux
+GOOD.MEDICINE = Médicaments
+GOOD.PARTS = Composants
+GOOD.LUXURY = Luxe
+GOOD.ARTIFACT = Artefacts
+UPG.LASER = Canon laser
+UPG.SHIELD = Bouclier
+UPG.HOLD = Soute
+UPG.JUMP = Moteur de saut
+UPG.SUIT = Combinaison
+SUIT.1 = Standard
+SUIT.2 = Renforcée
+SUIT.3 = Thermique
+SUIT.4 = Abyssale
+SHOP.REPAIR = Réparer la coque
+SHOP.REFUEL = Faire le plein
+SHOP.MAX = Max
+JOB.OFFERS = Disponibles
+JOB.NOOFFERS = Rien pour le moment
+JOB.ACTIVE = En cours
+JOB.NOACTIVE = Aucun
+JOB.REWARD = Prime {0} CR
+JOB.DELIVER = Livrer {0} T à {1}
+JOB.HUNT1 = Abattre 1 pirate
+JOB.HUNT = Abattre {0} pirates
+JOB.SCAN = Analyser {0} espèces inédites
+
+# --- Star map
+MAP.TITLE = Carte stellaire
+MAP.SYSTEM = Système {0}
+MAP.RANGE = Portée {0} AL
+MAP.DELIVERY = Livraison
+MAP.STAR = Étoile
+MAP.PLANETS = Planètes
+MAP.ECONOMY = Économie
+MAP.DANGER = Danger
+MAP.DISTANCE = Distance
+MAP.FUEL = Carburant
+MAP.HERE = Position actuelle
+MAP.NOTSPACE = Depuis l'espace seulement
+MAP.TOOFAR = Hors de portée
+MAP.NOFUEL = Carburant insuffisant
+
+# --- Messages
+MSG.HOLDFULL = Soute pleine
+MSG.SHIELDDOWN = Bouclier épuisé
+MSG.RESCUED = Capsule récupérée. Moitié du fret perdue.
+MSG.CRUISEOFF = Croisière coupée
+MSG.CRUISEON = Croisière engagée
+MSG.CRUISENO = Croisière bloquée : hostiles
+MSG.ALLY = Tir sur un allié. La patrouille réplique.
+MSG.BOUNTY = Prime : +{0} CR
+MSG.ARRIVED = Arrivée : {0}
+MSG.SCOOP = Récolte de carburant
+MSG.TOOFAST = Trop rapide
+MSG.OVERHEAT = Canon en surchauffe
+MSG.AMBUSH1 = Interception ! 1 hostile
+MSG.AMBUSH = Interception ! {0} hostiles
+MSG.SYSTEM = Système {0}, {1}
+MSG.TARGET = Cible : {0}
+MSG.CHARGING = Charge du saut vers {0}
+MSG.JOBDONE = Contrat rempli : +{0} CR
+MSG.NOCREDITS = Crédits insuffisants
+MSG.BYE = Bon vol, Engoulevent
+MSG.NOTSOLD = Non vendu ici
+MSG.JOBMAX = 4 contrats maximum
+MSG.NOROOM = Place en soute insuffisante
+MSG.PLANET = {0} : {1}
+MSG.ECHONEAR = Écho à proximité. Suivez le repère.
+MSG.LANDHINT = Posez-vous à basse altitude [{0}]
+MSG.ORBIT = Orbite de {0}
+MSG.ATTACK = {0} attaque. Repoussez-le [{1}]
+MSG.AIRBAD = Air : hostile. Surveillez votre O2.
+MSG.AIROK = Air : tolérable. Surveillez votre O2.
+MSG.IMPACT = Impact au sol
+MSG.LIQUID = Surface liquide : poser impossible
+MSG.TOOHIGH = Descendez sous 45 m
+MSG.NEWSPECIES = Inédit : {0} +{1} CR
+MSG.FALL = Chute
+MSG.O2LOW = O2 faible. Retournez au vaisseau.
+MSG.RESUMED = Reprise : {0}
+
+# --- Story
+# {0} planet, {1} align button, {2} cruise button
+STORY.INTRO.T = Sillage / Remise en service
+STORY.INTRO = Vaisseau éclaireur "Engoulevent". Hibernation : 112 ans.\nUn signal se répète depuis {0} : un écho, le premier de cinq.\nLa cible est verrouillée. Alignez le nez [{1}], engagez la croisière [{2}], posez-vous, écoutez.
+# {0} scan button, {1} beam button, {2} jetpack button
+STORY.FOOT.T = À pied
+STORY.FOOT = Marchez, approchez-vous des formes de vie et analysez-les [{0}] : chaque espèce inédite rapporte des crédits.\nLe rayon [{1}] récolte plantes et minéraux. [{2}] : propulseur dorsal.\nRemontez à bord pour refaire le plein d'O2.
+STORY.ECHO.T = Écho {0} / 5
+STORY.ECHO1 = "...ici le cartographe Idra Voss. Je laisse cinq balises derrière moi. Si quelqu'un les entend, c'est que le silence n'a pas gagné."
+STORY.ECHO2 = "Les étoiles d'ici ne sont pas toutes à leur place. Quelque chose les a rangées. J'ai d'abord cru à une erreur de mes instruments."
+STORY.ECHO3 = "Mon équipage est rentré. Je ne leur en veux pas. La nuit, les pierres chantent sur la même fréquence que mon radar."
+STORY.ECHO4 = "Elles ne sont pas des ruines. Ce sont des ponctuations. Toute la galaxie est une phrase, et je n'en ai lu que les virgules."
+STORY.ECHO5 = "Je suis arrivée au point final. Il est vide. Il attend un nom. Je n'ai pas osé. À toi de l'écrire, pilote."
+STORY.NEXT = Écho suivant : {0}, à {1} AL. +500 CR.
+STORY.END = Fin du sillage de Voss. Le vôtre commence. +10 000 CR.
+STORY.MONOLITH = La pierre vibre. Vos réservoirs se remplissent d'eux-mêmes : +35 carburant.\nPersonne ne comprend pourquoi. Ne posez pas la question trop fort.
+STORY.LORE1 = Journal de bord corrompu. Dernière entrée : "Pression stable. Les bêtes nous regardent dormir."
+STORY.LORE2 = Le module est vide depuis un siècle. La cafetière est encore sous tension.
+STORY.LORE3 = Manifeste de fret : 40 T de semences. Aucune trace. La vallée est très verte.
+STORY.LORE4 = Un message gravé dans la coque : "Ne pas réparer. On est bien ici."
+STORY.LORE5 = Bouée de levé topographique. Ses relevés valent encore quelque chose.

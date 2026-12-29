@@ -1,0 +1,115 @@
+# Test the game, build it for every PortMaster architecture and package it.
+# Pushing a tag such as v0.5.0 also publishes a GitHub release with the packages.
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref_type != 'tag' }}
+
+jobs:
+  test:
+    name: Lint and playthrough
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends g++ make shellcheck xvfb xauth \
+            libsdl2-dev libgles-dev libegl-dev libgl1-mesa-dri libegl-mesa0
+          pip install --break-system-packages actionlint-py==1.7.12.24
+      - run: make lint
+      - run: make test
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-output
+          path: build/test
+          if-no-files-found: ignore
+
+  package:
+    name: Build and package
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends make binutils libsdl2-dev libgles-dev libegl-dev
+          pip install --break-system-packages ziglang==0.13.0
+      - name: Check that the tag matches the VERSION file
+        if: github.ref_type == 'tag'
+        run: test "$GITHUB_REF_NAME" = "v$(cat VERSION)"
+      - run: make package
+      - uses: actions/upload-artifact@v7
+        with:
+          name: sillage-portmaster
+          path: dist
+          if-no-files-found: error
+
+  smoke:
+    name: Start on ${{ matrix.arch }}
+    needs: package
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { arch: aarch64, platform: linux/arm64 }
+          - { arch: armhf, platform: linux/arm/v7 }
+          - { arch: x86_64, platform: linux/amd64 }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: sillage-portmaster
+          path: dist
+      - uses: docker/setup-qemu-action@v4
+        with:
+          platforms: arm64,arm
+      - name: Run the packaged binary in a Debian container
+        env:
+          ARCH: ${{ matrix.arch }}
+          PLATFORM: ${{ matrix.platform }}
+        run: |
+          chmod +x "dist/ports/sillage/sillage/sillage.$ARCH"
+          docker run --rm --platform "$PLATFORM" -v "$PWD:/repo" -w /repo debian:bookworm-slim sh -c "
+            apt-get update -qq &&
+            apt-get install -y -qq --no-install-recommends xvfb xauth libsdl2-2.0-0 libgles2 libegl1 \
+              libgl1 libgl1-mesa-dri >/dev/null &&
+            sh tools/smoke.sh dist/ports/sillage/sillage/sillage.$ARCH"
+
+  release:
+    name: Publish the release
+    if: github.ref_type == 'tag'
+    needs: [test, package, smoke]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: sillage-portmaster
+          path: dist
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          (cd dist && sha256sum ./*.zip > SHA256SUMS)
+          gh release create "$GITHUB_REF_NAME" dist/*.zip dist/SHA256SUMS \
+            --repo "$GITHUB_REPOSITORY" --title "Sillage ${GITHUB_REF_NAME#v}" --generate-notes --verify-tag

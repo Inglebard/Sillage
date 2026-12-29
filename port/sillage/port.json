@@ -1,0 +1,36 @@
+{
+  "version": 4,
+  "name": "sillage.zip",
+  "items": [
+    "Sillage.sh",
+    "sillage"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Sillage",
+    "porter": [
+      "Sillage authors"
+    ],
+    "desc": "An original space exploration game. Fly, trade, fight, land on procedural planets, scan their wildlife and follow five echoes across a generated galaxy, in neon wireframe or in voxels.",
+    "desc_md": null,
+    "inst": "Ready to run.",
+    "inst_md": null,
+    "genres": [
+      "adventure",
+      "simulation"
+    ],
+    "image": null,
+    "rtr": true,
+    "exp": false,
+    "runtime": [],
+    "store": [],
+    "availability": "full",
+    "reqs": [],
+    "arch": [
+      "aarch64",
+      "armhf",
+      "x86_64"
+    ],
+    "min_glibc": "2.17"
+  }
+}
